@@ -18,4 +18,10 @@ class Helper {
         }
         return result
     }
+    fun isValidPassword(input: String) = when {
+        input.isBlank() -> "Password field is mandatory"
+        input.length < 6 -> "Length of password should be greater than 6"
+        input.length > 15 -> "Length of password should be less than 15"
+        else -> "Valid"
+    }
 }
