@@ -4,6 +4,8 @@ build/
 !gradle-wrapper.jar   # keep wrapper JAR in version control
 gradle-app.setting
 
+.kotlin/errors
+
 # Local environment
 local.properties
 *.env
