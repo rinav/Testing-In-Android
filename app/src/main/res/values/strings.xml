@@ -1,3 +1,7 @@
 <resources>
     <string name="app_name">TestingInAndroid</string>
+    <string name="previous">PREVIOUS</string>
+    <string name="next">NEXT</string>
+    <string name="quotes">Quotes</string>
+    <string name="share">Share</string>
 </resources>
