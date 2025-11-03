@@ -11,7 +11,8 @@ import androidx.lifecycle.viewmodel.viewModelFactory
 import com.google.android.material.floatingactionbutton.FloatingActionButton
 import dev.rinav.myapplication.R
 
-class QuoteActivity : AppCompatActivity() {
+
+class QuoteActivity : AppCompatActivity(R.layout.activity_quote) {
     lateinit var quoteViewModel: QuoteViewModel
 
     private val quoteText: TextView
@@ -32,7 +33,6 @@ class QuoteActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         //enableEdgeToEdge()
-        setContentView(R.layout.activity_quote)
 
         btnPrevious.setOnClickListener(::onPrevious)
         btnNext.setOnClickListener(::onNext)
