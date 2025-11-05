@@ -1,4 +1,4 @@
-package dev.rinav.myapplication.quote
+package dev.rinav.myapplication.quote.data.domain
 
 import kotlinx.serialization.Serializable
 

@@ -10,6 +10,7 @@ import androidx.lifecycle.viewmodel.initializer
 import androidx.lifecycle.viewmodel.viewModelFactory
 import com.google.android.material.floatingactionbutton.FloatingActionButton
 import dev.rinav.myapplication.R
+import dev.rinav.myapplication.quote.data.domain.Quote
 
 
 class QuoteActivity : AppCompatActivity(R.layout.activity_quote) {

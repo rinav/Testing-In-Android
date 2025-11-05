@@ -1,6 +1,7 @@
 package dev.rinav.myapplication.quote
 
 import android.content.Context
+import dev.rinav.myapplication.quote.data.domain.Quote
 import kotlinx.serialization.json.Json
 
 class QuoteManager {

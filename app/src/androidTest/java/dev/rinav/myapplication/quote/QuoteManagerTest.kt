@@ -2,6 +2,7 @@ package dev.rinav.myapplication.quote
 
 import android.content.Context
 import androidx.test.core.app.ApplicationProvider
+import dev.rinav.myapplication.quote.data.domain.Quote
 import kotlinx.serialization.SerializationException
 import org.junit.Assert.assertEquals
 import org.junit.Before
