@@ -5,6 +5,7 @@ plugins {
     alias(libs.plugins.kotlin.serialization)
     alias(libs.plugins.kotlin.ksp)
 }
+val mockitoAgent = configurations.create("mockitoAgent")
 
 android {
     namespace = "dev.rinav.myapplication"
@@ -69,6 +70,9 @@ dependencies {
     testImplementation(libs.androidx.architecture.core.testing)
     testImplementation(libs.androidx.lifecycle.runtime.testing)
     testImplementation(libs.androidx.room.testing)
+    testImplementation(libs.mockito.core)
+    testImplementation(libs.mockito.kotlin)
+    mockitoAgent(libs.mockito.core) { isTransitive = false }
 
     androidTestImplementation(libs.androidx.junit)
     androidTestImplementation(libs.androidx.junit.ext)
