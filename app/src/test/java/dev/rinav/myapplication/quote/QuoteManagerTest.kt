@@ -24,7 +24,7 @@ class QuoteManagerTest {
     @Before
     fun setup() {
         quoteManager = QuoteManager()
-        
+
         MockitoAnnotations.openMocks(this)
 
         val testStream = QuoteManager::class.java.getResourceAsStream("/quotes.json")

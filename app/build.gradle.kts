@@ -70,6 +70,7 @@ dependencies {
     testImplementation(libs.androidx.architecture.core.testing)
     testImplementation(libs.androidx.lifecycle.runtime.testing)
     testImplementation(libs.androidx.room.testing)
+    testImplementation(libs.kotlinx.coroutines.test)
     testImplementation(libs.mockito.core)
     testImplementation(libs.mockito.kotlin)
     mockitoAgent(libs.mockito.core) { isTransitive = false }
