@@ -39,13 +39,13 @@ class QuoteManagerTest {
     fun populateQuotesFromAssets_when_valid_json_expected_count() {
         val context = ApplicationProvider.getApplicationContext<Context>()
         quoteManager.populateQuotesFromAssets(context = context, fileName = "quotes.json")
-        assertEquals(102, quoteManager.quotes.size)
+        assertEquals(102, quoteManager.quoteCount())
     }
 
     @Test
-    fun populateQuotes_expected_CorrectQuote() {
+    fun populateQuotes_expected_CorrectQuoteCount() {
         quoteManager.populateQuotes(quotes)
-        assertEquals(3, quoteManager.quotes.size)
+        assertEquals(3, quoteManager.quoteCount())
     }
 
     @Test

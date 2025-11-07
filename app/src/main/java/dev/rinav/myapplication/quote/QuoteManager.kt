@@ -5,8 +5,8 @@ import dev.rinav.myapplication.quote.data.domain.Quote
 import kotlinx.serialization.json.Json
 
 class QuoteManager {
-    var quotes = emptyArray<Quote>()
-    var currentQuoteIndex = 0
+    private var quotes = emptyArray<Quote>()
+    private var currentQuoteIndex = 0
 
     fun populateQuotesFromAssets(context: Context, fileName: String) {
         val inputStream = context.assets.open(fileName)
@@ -35,4 +35,6 @@ class QuoteManager {
         if (currentQuoteIndex == 0) return quotes[currentQuoteIndex]
         return quotes[--currentQuoteIndex]
     }
+
+    fun quoteCount(): Int = quotes.size
 }
